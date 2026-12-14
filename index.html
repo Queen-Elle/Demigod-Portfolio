@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Founder Name | Founder of DEMIGOD ARTS</title>
+<meta name="description" content="Portfolio of the founder of DEMIGOD ARTS: paintings, drawings and body art.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#4a0d1a; --wine-deep:#32070f; --wine-soft:#5c1424;
+    --gold:#c9a45c; --gold-light:#e8d3a0; --line:rgba(201,164,92,.35);
+    --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--wine);color:var(--gold-light);font:300 1.05rem/1.8 var(--sans)}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;color:var(--gold)}
+  .wrap{width:min(1180px,100% - 3rem);margin:auto}
+  .label{text-transform:uppercase;letter-spacing:.35em;font-size:.72rem;color:var(--gold)}
+
+  header{border-bottom:1px solid var(--line)}
+  nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0}
+  .brand{display:flex;align-items:center;font-family:var(--serif);font-size:1.4rem;letter-spacing:.2em;color:var(--gold)}
+  .brand img{height:48px;margin-right:.8rem}
+  nav ul{display:flex;gap:2rem;list-style:none;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
+  nav ul a:hover{color:var(--gold)}
+
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:5rem;align-items:center;padding:6rem 0}
+  h1{font-size:clamp(3.2rem,8vw,6.5rem);margin:1.2rem 0}
+  .hero p.intro{max-width:32rem}
+  .btn{display:inline-block;margin:2.2rem 1rem 0 0;padding:.9rem 2rem;border:1px solid var(--gold);
+       text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;transition:.3s}
+  .btn:hover,.btn.solid{background:var(--gold);color:var(--wine-deep)}
+  .btn.solid:hover{background:var(--gold-light)}
+
+  /* Picture boxes: the placeholder text shows until you upload the image */
+  .frame{position:relative;background:var(--wine-deep);overflow:hidden;display:grid;place-items:center;
+         text-align:center;font:italic 1.2rem var(--serif);color:var(--gold)}
+  .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .portrait{aspect-ratio:4/5;outline:1px solid var(--gold);outline-offset:14px}
+
+  section{padding:6rem 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:.6rem 0 2.5rem}
+  .about{display:grid;grid-template-columns:1fr 1.3fr;gap:4rem}
+  .about p+p{margin-top:1.2rem}
+
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+  .works .frame{aspect-ratio:3/4;border:1px solid var(--line)}
+  figcaption{padding-top:1rem}
+  figcaption h3{font-size:1.5rem}
+
+  .disciplines{background:var(--wine-deep)}
+  .row{display:grid;grid-template-columns:1fr 1.5fr;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line)}
+  .row h3{font-size:2rem}
+
+  .contact{text-align:center}
+  .contact p{max-width:34rem;margin:auto}
+
+  footer{border-top:1px solid var(--line);padding:2rem 0;text-align:center;font-size:.8rem;letter-spacing:.15em}
+
+  @media(max-width:800px){
+    .hero,.about,.row{grid-template-columns:1fr;gap:2.5rem}
+    .row{gap:.5rem}
+    .hero{padding:4rem 0}
+    .works{grid-template-columns:1fr}
+    section{padding:4rem 0}
+    nav{justify-content:center}
+    nav ul{gap:1.4rem}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top"><img src="logo.png" alt="" onerror="this.remove()">DEMIGOD ARTS</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#craft">Craft</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <p class="label">Founder of DEMIGOD ARTS</p>
+      <h1>Uche Jim Kelly</h1>
+      <h3>DEMIGOD</h3>
+      <p class="intro">Artist working across painting, drawing and body art. Each piece is made with patience, detail and a love for the person it is made for.</p>
+      <a class="btn solid" href="#works">View the works</a>
+      <a class="btn" href="#contact">Commission a piece</a>
+    </div>
+    <div class="frame portrait">Founder portrait<img src="founder.jpg" alt="Portrait of the founder" onerror="this.remove()"></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <p class="label">About</p>
+        <h2>The hand behind the brand</h2>
+      </div>
+      <div>
+        <p>[Where the founder's love for art began, in two or three sentences.]</p>
+        <p>[Why DEMIGOD ARTS was started, and what the founder wants people to feel when they see the work.]</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <p class="label">Portfolio</p>
+      <h2>Selected works</h2>
+      <div class="works">
+        <figure>
+          <div class="frame">Painting<img src="work-1.jpg" alt="Selected painting" onerror="this.remove()"></div>
+          <figcaption><h3>Untitled I</h3><p class="label">Painting</p></figcaption>
+        </figure>
+        <figure>
+          <div class="frame">Drawing<img src="work-2.jpg" alt="Selected drawing" onerror="this.remove()"></div>
+          <figcaption><h3>Untitled II</h3><p class="label">Drawing</p></figcaption>
+        </figure>
+        <figure>
+          <div class="frame">Body art<img src="work-3.jpg" alt="Selected body art" onerror="this.remove()"></div>
+          <figcaption><h3>Untitled III</h3><p class="label">Body art</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" class="disciplines">
+    <div class="wrap">
+      <p class="label">Craft</p>
+      <h2>Disciplines</h2>
+      <div class="row"><h3>Paintings</h3><p>Original pieces and portraits made to be kept and passed on.</p></div>
+      <div class="row"><h3>Drawings</h3><p>Fine, detailed work, from single studies to family portraits.</p></div>
+      <div class="row"><h3>Body art</h3><p>The body as canvas, for celebrations, shoots and special moments.</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="label">Contact</p>
+      <h2>Commission a piece</h2>
+      <p>Send a picture or family portrait you would like brought to life.</p>
+      <!-- Replace the number (country code, no + or spaces) and the email -->
+      <a class="btn solid" href="https://wa.me/234XXXXXXXXXX">WhatsApp</a>
+      <a class="btn" href="mailto:hello@example.com">Email</a>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; 2026 DEMIGOD ARTS</footer>
+
+</body>
+</html>
