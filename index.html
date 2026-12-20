@@ -3,13 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Founder Name | Founder of DEMIGOD ARTS</title>
-<meta name="description" content="Portfolio of the founder of DEMIGOD ARTS: paintings, drawings and body art.">
+<title>Uchejim Kelly | Founder of DemigodArts</title>
+<meta name="description" content="Portfolio of Uchejim Kelly, founder of DemigodArts: paintings, drawings, murals and tattoo.">
+<meta name="theme-color" content="#3f0d19">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="assets/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --wine:#4a0d1a; --wine-deep:#32070f; --wine-soft:#5c1424;
+    --wine:#4a0d1a; --wine-deep:#3f0d19; --wine-soft:#5c1424;
     --gold:#c9a45c; --gold-light:#e8d3a0; --line:rgba(201,164,92,.35);
     --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
   }
@@ -22,10 +28,10 @@
   .wrap{width:min(1180px,100% - 3rem);margin:auto}
   .label{text-transform:uppercase;letter-spacing:.35em;font-size:.72rem;color:var(--gold)}
 
-  header{border-bottom:1px solid var(--line)}
+  header{border-bottom:1px solid var(--line);background:var(--wine-deep)}
   nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0}
   .brand{display:flex;align-items:center;font-family:var(--serif);font-size:1.4rem;letter-spacing:.2em;color:var(--gold)}
-  .brand img{height:48px;margin-right:.8rem}
+  .brand img{height:56px;width:auto;margin-right:.9rem}
   nav ul{display:flex;gap:2rem;list-style:none;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem}
   nav ul a:hover{color:var(--gold)}
 
@@ -60,13 +66,20 @@
   .contact{text-align:center}
   .contact p{max-width:34rem;margin:auto}
 
+  .emblem{background:var(--wine-deep);text-align:center;padding:4rem 0 2rem}
+  .emblem img{width:min(320px,70%);height:auto;display:block;margin:auto}
+  .collections{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+  .card{display:block;padding:3rem 2.5rem;border:1px solid var(--line);transition:.3s}
+  .card:hover{border-color:var(--gold);background:var(--wine-deep)}
+  .card h3{font-size:2.4rem;margin:.6rem 0 .8rem}
+  .card .arrow{display:inline-block;margin-top:1.6rem;text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;color:var(--gold)}
   footer{border-top:1px solid var(--line);padding:2rem 0;text-align:center;font-size:.8rem;letter-spacing:.15em}
 
   @media(max-width:800px){
     .hero,.about,.row{grid-template-columns:1fr;gap:2.5rem}
     .row{gap:.5rem}
     .hero{padding:4rem 0}
-    .works{grid-template-columns:1fr}
+    .works,.collections{grid-template-columns:1fr}
     section{padding:4rem 0}
     nav{justify-content:center}
     nav ul{gap:1.4rem}
@@ -78,7 +91,7 @@
 
 <header>
   <nav class="wrap" aria-label="Main">
-    <a class="brand" href="#top"><img src="logo.png" alt="" onerror="this.remove()">DEMIGOD ARTS</a>
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="DemigodArts logo">DemigodArts</a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#works">Works</a></li>
@@ -91,14 +104,13 @@
 <main id="top">
   <div class="wrap hero">
     <div>
-      <p class="label">Founder of DEMIGOD ARTS</p>
-      <h1>Uche Jim Kelly</h1>
-      <h3>DEMIGOD</h3>
-      <p class="intro">Artist working across painting, drawing and body art. Each piece is made with patience, detail and a love for the person it is made for.</p>
+      <p class="label">Founder of DemigodArts</p>
+      <h1>Uchejim Kelly</h1>
+      <p class="intro">Artist working across painting, drawing, murals and tattoo. Each piece is made with patience, detail and a love for the person it is made for.</p>
       <a class="btn solid" href="#works">View the works</a>
-      <a class="btn" href="#contact">Commission a piece</a>
+      <a class="btn" data-brand="commission.html" href="#contact">Commission a piece</a>
     </div>
-    <div class="frame portrait">Founder portrait<img src="founder.jpg" alt="Portrait of the founder" onerror="this.remove()"></div>
+    <div class="frame portrait">Founder portrait<img src="assets/founder.jpg" alt="Portrait of the founder" onerror="this.remove()"></div>
   </div>
 
   <section id="about">
@@ -109,7 +121,7 @@
       </div>
       <div>
         <p>[Where the founder's love for art began, in two or three sentences.]</p>
-        <p>[Why DEMIGOD ARTS was started, and what the founder wants people to feel when they see the work.]</p>
+        <p>[Why DemigodArts was started, and what the founder wants people to feel when they see the work.]</p>
       </div>
     </div>
   </section>
@@ -120,17 +132,38 @@
       <h2>Selected works</h2>
       <div class="works">
         <figure>
-          <div class="frame">Painting<img src="work-1.jpg" alt="Selected painting" onerror="this.remove()"></div>
+          <div class="frame">Painting<img src="assets/work-1.jpg" alt="Selected painting" onerror="this.remove()"></div>
           <figcaption><h3>Untitled I</h3><p class="label">Painting</p></figcaption>
         </figure>
         <figure>
-          <div class="frame">Drawing<img src="work-2.jpg" alt="Selected drawing" onerror="this.remove()"></div>
+          <div class="frame">Drawing<img src="assets/work-2.jpg" alt="Selected drawing" onerror="this.remove()"></div>
           <figcaption><h3>Untitled II</h3><p class="label">Drawing</p></figcaption>
         </figure>
         <figure>
-          <div class="frame">Body art<img src="work-3.jpg" alt="Selected body art" onerror="this.remove()"></div>
-          <figcaption><h3>Untitled III</h3><p class="label">Body art</p></figcaption>
+          <div class="frame">Mural<img src="assets/work-3.jpg" alt="Selected mural" onerror="this.remove()"></div>
+          <figcaption><h3>Untitled III</h3><p class="label">Mural</p></figcaption>
         </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="wrap">
+      <p class="label">The brand</p>
+      <h2>Explore the collections</h2>
+      <div class="collections">
+        <a class="card" data-brand="signature-works.html" href="#">
+          <span class="label">Collection</span>
+          <h3>Signature Works</h3>
+          <p>The major works of DemigodArts, in burgundy and gold.</p>
+          <span class="arrow">View collection &rarr;</span>
+        </a>
+        <a class="card" data-brand="spectrum.html" href="#">
+          <span class="label">Collection</span>
+          <h3>The Spectrum</h3>
+          <p>Works of the brand in every other colour.</p>
+          <span class="arrow">View collection &rarr;</span>
+        </a>
       </div>
     </div>
   </section>
@@ -141,7 +174,8 @@
       <h2>Disciplines</h2>
       <div class="row"><h3>Paintings</h3><p>Original pieces and portraits made to be kept and passed on.</p></div>
       <div class="row"><h3>Drawings</h3><p>Fine, detailed work, from single studies to family portraits.</p></div>
-      <div class="row"><h3>Body art</h3><p>The body as canvas, for celebrations, shoots and special moments.</p></div>
+      <div class="row"><h3>Murals</h3><p>Large-scale work for homes, interiors and spaces, made on commission.</p></div>
+      <div class="row"><h3>Tattoo</h3><p>Fine, considered pieces designed around the person wearing them.</p></div>
     </div>
   </section>
 
@@ -150,6 +184,7 @@
       <p class="label">Contact</p>
       <h2>Commission a piece</h2>
       <p>Send a picture or family portrait you would like brought to life.</p>
+      <a class="btn" data-brand="commission.html" href="#contact">Commission page</a>
       <!-- Replace the number (country code, no + or spaces) and the email -->
       <a class="btn solid" href="https://wa.me/234XXXXXXXXXX">WhatsApp</a>
       <a class="btn" href="mailto:hello@example.com">Email</a>
@@ -157,7 +192,17 @@
   </section>
 </main>
 
-<footer>&copy; 2026 DEMIGOD ARTS</footer>
+<div class="emblem"><img src="assets/logo-full.jpg" alt="DemigodArts emblem: paintbrush and palette within a laurel arch"></div>
 
+<footer style="background:var(--wine-deep);border-top:0">&copy; 2026 DemigodArts</footer>
+
+<script>
+  // 1) Put your DemigodArts brand site address here (keep the slash at the end).
+  // 2) If a brand page has a different file name, change it in the data-brand="..." of the link above.
+  var BRAND_URL = "https://YOUR-USERNAME.github.io/YOUR-BRAND-REPO/";
+  document.querySelectorAll("[data-brand]").forEach(function (a) {
+    a.href = BRAND_URL + a.getAttribute("data-brand");
+  });
+</script>
 </body>
 </html>
